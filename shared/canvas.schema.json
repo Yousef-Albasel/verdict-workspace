@@ -1,0 +1,618 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "number",
+      "const": 1
+    },
+    "purpose": {
+      "type": "string",
+      "enum": [
+        "hackathon",
+        "startup",
+        "fun",
+        "other"
+      ]
+    },
+    "fields": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "maxLength": 3000
+            },
+            "state": {
+              "type": "string",
+              "enum": [
+                "inferred",
+                "confirmed",
+                "user_written",
+                "challenged"
+              ]
+            },
+            "provenance": {
+              "type": "string",
+              "enum": [
+                "system",
+                "user"
+              ]
+            },
+            "locked": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "value",
+            "state",
+            "provenance",
+            "locked"
+          ],
+          "additionalProperties": false
+        },
+        "problem": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "maxLength": 3000
+            },
+            "state": {
+              "type": "string",
+              "enum": [
+                "inferred",
+                "confirmed",
+                "user_written",
+                "challenged"
+              ]
+            },
+            "provenance": {
+              "type": "string",
+              "enum": [
+                "system",
+                "user"
+              ]
+            },
+            "locked": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "value",
+            "state",
+            "provenance",
+            "locked"
+          ],
+          "additionalProperties": false
+        },
+        "audience": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "maxLength": 3000
+            },
+            "state": {
+              "type": "string",
+              "enum": [
+                "inferred",
+                "confirmed",
+                "user_written",
+                "challenged"
+              ]
+            },
+            "provenance": {
+              "type": "string",
+              "enum": [
+                "system",
+                "user"
+              ]
+            },
+            "locked": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "value",
+            "state",
+            "provenance",
+            "locked"
+          ],
+          "additionalProperties": false
+        },
+        "solution": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "maxLength": 3000
+            },
+            "state": {
+              "type": "string",
+              "enum": [
+                "inferred",
+                "confirmed",
+                "user_written",
+                "challenged"
+              ]
+            },
+            "provenance": {
+              "type": "string",
+              "enum": [
+                "system",
+                "user"
+              ]
+            },
+            "locked": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "value",
+            "state",
+            "provenance",
+            "locked"
+          ],
+          "additionalProperties": false
+        },
+        "wedge": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "maxLength": 3000
+            },
+            "state": {
+              "type": "string",
+              "enum": [
+                "inferred",
+                "confirmed",
+                "user_written",
+                "challenged"
+              ]
+            },
+            "provenance": {
+              "type": "string",
+              "enum": [
+                "system",
+                "user"
+              ]
+            },
+            "locked": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "value",
+            "state",
+            "provenance",
+            "locked"
+          ],
+          "additionalProperties": false
+        },
+        "why_now": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "maxLength": 3000
+            },
+            "state": {
+              "type": "string",
+              "enum": [
+                "inferred",
+                "confirmed",
+                "user_written",
+                "challenged"
+              ]
+            },
+            "provenance": {
+              "type": "string",
+              "enum": [
+                "system",
+                "user"
+              ]
+            },
+            "locked": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "value",
+            "state",
+            "provenance",
+            "locked"
+          ],
+          "additionalProperties": false
+        },
+        "alternatives": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "maxLength": 3000
+            },
+            "state": {
+              "type": "string",
+              "enum": [
+                "inferred",
+                "confirmed",
+                "user_written",
+                "challenged"
+              ]
+            },
+            "provenance": {
+              "type": "string",
+              "enum": [
+                "system",
+                "user"
+              ]
+            },
+            "locked": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "value",
+            "state",
+            "provenance",
+            "locked"
+          ],
+          "additionalProperties": false
+        },
+        "differentiator": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "maxLength": 3000
+            },
+            "state": {
+              "type": "string",
+              "enum": [
+                "inferred",
+                "confirmed",
+                "user_written",
+                "challenged"
+              ]
+            },
+            "provenance": {
+              "type": "string",
+              "enum": [
+                "system",
+                "user"
+              ]
+            },
+            "locked": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "value",
+            "state",
+            "provenance",
+            "locked"
+          ],
+          "additionalProperties": false
+        },
+        "constraints": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "maxLength": 3000
+            },
+            "state": {
+              "type": "string",
+              "enum": [
+                "inferred",
+                "confirmed",
+                "user_written",
+                "challenged"
+              ]
+            },
+            "provenance": {
+              "type": "string",
+              "enum": [
+                "system",
+                "user"
+              ]
+            },
+            "locked": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "value",
+            "state",
+            "provenance",
+            "locked"
+          ],
+          "additionalProperties": false
+        },
+        "stop_conditions": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "maxLength": 3000
+            },
+            "state": {
+              "type": "string",
+              "enum": [
+                "inferred",
+                "confirmed",
+                "user_written",
+                "challenged"
+              ]
+            },
+            "provenance": {
+              "type": "string",
+              "enum": [
+                "system",
+                "user"
+              ]
+            },
+            "locked": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "value",
+            "state",
+            "provenance",
+            "locked"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "title",
+        "problem",
+        "audience",
+        "solution",
+        "wedge",
+        "why_now",
+        "alternatives",
+        "differentiator",
+        "constraints",
+        "stop_conditions"
+      ],
+      "additionalProperties": false
+    },
+    "assumptions": {
+      "maxItems": 12,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,80}$"
+          },
+          "statement": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1500
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "untested",
+              "supported",
+              "contradicted",
+              "tested_by_you"
+            ]
+          },
+          "importance": {
+            "type": "string",
+            "enum": [
+              "critical",
+              "important",
+              "secondary"
+            ]
+          },
+          "evidence_ids": {
+            "maxItems": 20,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 100
+            }
+          },
+          "locked": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "statement",
+          "status",
+          "importance",
+          "evidence_ids",
+          "locked"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "verdict": {
+      "type": "object",
+      "properties": {
+        "decision": {
+          "type": "string",
+          "enum": [
+            "pursue",
+            "narrow",
+            "pivot",
+            "park"
+          ]
+        },
+        "confidence": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "what_would_change": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "evidence_ids": {
+          "maxItems": 20,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 100
+          }
+        }
+      },
+      "required": [
+        "decision",
+        "confidence",
+        "rationale",
+        "what_would_change",
+        "evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "next_test": {
+      "type": "object",
+      "properties": {
+        "assumption_id": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "hypothesis": {
+          "type": "string",
+          "maxLength": 3000
+        },
+        "why": {
+          "type": "string",
+          "maxLength": 3000
+        },
+        "experiment": {
+          "type": "string",
+          "maxLength": 3000
+        },
+        "measurements": {
+          "maxItems": 8,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 300
+          }
+        },
+        "threshold": {
+          "type": "string",
+          "maxLength": 3000
+        },
+        "if_passes": {
+          "type": "string",
+          "maxLength": 3000
+        },
+        "if_fails": {
+          "type": "string",
+          "maxLength": 3000
+        }
+      },
+      "required": [
+        "assumption_id",
+        "hypothesis",
+        "why",
+        "experiment",
+        "measurements",
+        "threshold",
+        "if_passes",
+        "if_fails"
+      ],
+      "additionalProperties": false
+    },
+    "research_plan": {
+      "maxItems": 8,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+      }
+    },
+    "questions": {
+      "maxItems": 3,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "field": {
+            "type": "string",
+            "enum": [
+              "title",
+              "problem",
+              "audience",
+              "solution",
+              "wedge",
+              "why_now",
+              "alternatives",
+              "differentiator",
+              "constraints",
+              "stop_conditions"
+            ]
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "options": {
+            "maxItems": 4,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 150
+            }
+          },
+          "answer": {
+            "type": "string",
+            "maxLength": 500
+          },
+          "skipped": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "field",
+          "question",
+          "options",
+          "answer",
+          "skipped"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "blanket_confirmed": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "purpose",
+    "fields",
+    "assumptions",
+    "verdict",
+    "next_test",
+    "research_plan",
+    "questions",
+    "blanket_confirmed"
+  ],
+  "additionalProperties": false
+}

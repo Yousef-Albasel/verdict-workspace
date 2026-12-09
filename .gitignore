@@ -1,0 +1,16 @@
+# Component repositories are tracked as Git submodules.
+.env
+.env.*
+!.env.example
+tmp/
+Plan/
+node_modules/
+.ruff_cache/
+.DS_Store
+*.log
+.idea/
+.vscode/
+searxng/searxng/settings.yml
+searxng/searxng/limiter.toml
+searxng/searxng/uwsgi.ini
+searxng/searxng/secret_key

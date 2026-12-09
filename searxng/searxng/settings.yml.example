@@ -1,0 +1,11 @@
+use_default_settings: true
+server:
+  port: 8080
+  bind_address: 0.0.0.0
+  secret_key: REPLACE_WITH_A_RANDOM_SECRET_BEFORE_STARTING
+search:
+  safe_search: 1
+  autocomplete: duckduckgo
+  formats:
+    - html
+    - json
